@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Espadrilles Try-On · Vosto Baby Silk Faggio</title>
+<meta name="claude:search" content="A phone camera shoe try-on demo. Point the back camera at the floor, step into frame, and a 3D model of a taupe suede buckle mule espadrille is fitted onto each foot. Also works with two uploaded photos or a built-in sample scene. Dark mobile AR-style viewer.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0d0c0b;color:#f3ede2;font:15px/1.4 -apple-system,system-ui,Segoe UI,Roboto,sans-serif}
+#stage{position:relative;width:100%;max-width:520px;height:100dvh;margin:0 auto;overflow:hidden;background:#151311}
+#stage canvas{position:absolute;inset:0;pointer-events:none}
+#status{position:absolute;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);max-width:88%;padding:8px 14px;border-radius:99px;background:rgba(20,18,16,.78);backdrop-filter:blur(8px);font-size:13px;text-align:center;border:1px solid rgba(255,255,255,.12)}
+#status.ok{border-color:#6fcf97}#status.warn{border-color:#f2b84b}
+#intro{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px 20px calc(22px + env(safe-area-inset-bottom));background:linear-gradient(transparent 20%,rgba(13,12,11,.94) 62%)}
+h1{font:600 24px/1.15 Georgia,serif;margin:0 0 4px}.sub{color:#b8ad98;margin:0 0 16px;font-size:13px}
+ol{margin:0 0 16px;padding-left:18px;color:#d8cfbf;font-size:13px}
+button,.btn{appearance:none;border:0;border-radius:12px;padding:13px 16px;font:600 15px inherit;font-family:inherit;background:#e7d9b8;color:#1b1814;width:100%;text-align:center;display:block;cursor:pointer}
+.row{display:flex;gap:8px;margin-top:8px}.row>*{flex:1}
+.ghost{background:rgba(255,255,255,.09);color:#f3ede2;font-weight:500;font-size:13px;padding:11px 8px}
+.ghost.done{background:#2c5a3f}input[type=file]{display:none}
+#bar{position:absolute;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(13,12,11,.85) 40%);display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px}
+#bar select,#bar input[type=range]{background:rgba(255,255,255,.1);color:#f3ede2;border:0;border-radius:8px;padding:6px}
+#bar .ghost{width:auto;flex:0 0 auto;padding:8px 10px;font-size:12px;border-radius:8px}
+#bar label{display:flex;align-items:center;gap:5px}
+</style></head><body>
+<div id="stage">
+<canvas id="cv-vid"></canvas><canvas id="cv-gl"></canvas><canvas id="cv-cut"></canvas><canvas id="cv-dbg"></canvas>
+<div id="status" style="display:none"></div>
+<div id="bar">
+<label>EU <select id="sz"><option>40</option><option>41</option><option>42</option><option selected>43</option><option>44</option><option>45</option><option>46</option></select></label>
+<label>Fit <input id="fine" type="range" min=".8" max="1.25" step=".01" value="1" style="width:84px"></label>
+<label><input id="dbg" type="checkbox">Detection</label>
+<button class="ghost" id="swap">Swap L/R</button><button class="ghost" id="recal">Recalibrate</button><button class="ghost" id="glb">.glb</button><button class="ghost" id="menu">☰</button>
+</div>
+<div id="intro">
+<h1>Vosto Baby Silk · Faggio</h1>
+<p class="sub">Espadrilles suede buckle mule — virtual try-on demo</p>
+<ol><li>Lay the phone on the floor (or a stand), back camera pointing straight down.</li><li>Step out of frame — it learns the floor for 4&nbsp;s.</li><li>Step in, barefoot or in socks. The shoes snap onto your feet.</li></ol>
+<button id="btn-cam">Open camera</button>
+<div class="row"><label class="btn ghost" id="lab-floor">1 · Empty floor photo<input id="in-floor" type="file" accept="image/*"></label><label class="btn ghost" id="lab-feet">2 · Feet photo<input id="in-feet" type="file" accept="image/*"></label></div>
+<div class="row"><button class="ghost" id="btn-sample">Try the built-in sample scene</button></div>
+</div></div>
+<script>/*BUNDLE*/</script></body></html>
